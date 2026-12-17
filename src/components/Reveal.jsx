@@ -1,15 +1,16 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 export default function Reveal({ children, className = '', delay = 0 }) {
   const ref = useRef(null)
+  const [visible, setVisible] = useState(false)
 
   useEffect(() => {
     const el = ref.current
-    if (!el) return
+    if (!el) return undefined
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          el.classList.add('is-visible')
+          setVisible(true)
           observer.disconnect()
         }
       },
@@ -20,7 +21,11 @@ export default function Reveal({ children, className = '', delay = 0 }) {
   }, [])
 
   return (
-    <div ref={ref} className={`reveal ${className}`} style={{ transitionDelay: `${delay}ms` }}>
+    <div
+      ref={ref}
+      className={`reveal ${visible ? 'is-visible' : ''} ${className}`}
+      style={{ transitionDelay: visible ? '0ms' : `${delay}ms` }}
+    >
       {children}
     </div>
   )
