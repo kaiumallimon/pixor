@@ -25,7 +25,7 @@ export default function Pricing() {
           aria-hidden
           className="mb-10 text-[clamp(4rem,13.5vw,13rem)] leading-[0.95] font-semibold tracking-[-0.04em] whitespace-nowrap text-ink/6 select-none md:mb-14"
         >
-          Pricing
+          Pricing.
         </p>
 
         <div

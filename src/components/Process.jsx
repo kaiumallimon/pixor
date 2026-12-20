@@ -53,7 +53,7 @@ export default function Process() {
             <BlurText as="span" text="How we" delay={70} className="block" />
             <BlurText
               as="span"
-              text="work together"
+              text="work together."
               delay={70}
               startDelay={140}
               className="block font-serif font-normal text-olive italic"

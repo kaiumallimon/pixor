@@ -70,9 +70,8 @@ export default function Nav() {
         <div className="mx-auto flex max-w-[1320px] items-center justify-between px-6 py-5 md:px-12">
           <a
             href="#top"
-            className="flex items-center gap-2 font-display text-2xl tracking-[0.04em]"
+            className="flex items-center font-display text-2xl tracking-[0.04em] text-accent"
           >
-            <span className="size-2 rounded-full bg-accent" />
             {nav.brand}
           </a>
 

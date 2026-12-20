@@ -325,7 +325,7 @@ export const faq = {
 
 export const contact = {
   titleSans: 'Have an idea?',
-  titleSerif: "Let's Build",
+  titleSerif: "Let's Build.",
   email: 'hello@pixor.studio',
   note: 'Currently booking new projects for 2027. We reply within two business days.',
   services: ['Brand Identity', 'UI/UX Design', 'Web Development', 'Motion Direction'],
